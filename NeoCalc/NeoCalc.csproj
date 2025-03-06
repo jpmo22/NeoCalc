@@ -1,0 +1,24 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <None Remove="resources\NCalc32.png" />
+    <None Remove="resources\NeoCalcIcon512.png" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <EmbeddedResource Include="resources\NCalc32.png" />
+    <EmbeddedResource Include="resources\NeoCalcIcon512.png" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <PackageReference Include="NCalcSync" Version="5.4.1" />
+    <PackageReference Include="OutSystems.ExternalLibraries.SDK" Version="1.5.0" />
+  </ItemGroup>
+
+</Project>
