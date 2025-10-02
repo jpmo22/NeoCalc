@@ -17,10 +17,8 @@
   </ItemGroup>
 
   <ItemGroup>
-    <PackageReference Include="NCalcSync" Version="5.4.1" />
+    <PackageReference Include="NCalcSync" Version="5.2.11" />
     <PackageReference Include="OutSystems.ExternalLibraries.SDK" Version="1.5.0" />
-	<PackageReference Include="Microsoft.Extensions.Caching.Abstractions" Version="8.0.1" />
-	<PackageReference Include="Microsoft.Extensions.Logging.Abstractions" Version="8.0.1" />
   </ItemGroup>
 
 </Project>
