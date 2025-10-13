@@ -70,7 +70,7 @@ namespace NeoCalc
             try
             {
                 var exp = BuildExpression(Expression, Parameters);
-
+                
                 if (exp.HasErrors())
                 {
                     ErrorMessage = exp.Error.Message ?? "Unknown error";
